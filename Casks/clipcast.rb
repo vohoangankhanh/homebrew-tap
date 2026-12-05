@@ -1,6 +1,6 @@
 cask "clipcast" do
-  version "1.0.0"
-  sha256 "3fa88ffa9a9f504bcc25b391d61d865da08d670d5e25e1d02f2b3e01efbb101b"
+  version "1.0.1"
+  sha256 "a8496e9be9b502f63b5a4e01def621fe34b1d3915012c54dcbc6ad6e0cfc10a6"
 
   url "https://github.com/vohoangankhanh/ClipCast/releases/download/v#{version}/ClipCast-#{version}-universal.zip"
   name "ClipCast"
